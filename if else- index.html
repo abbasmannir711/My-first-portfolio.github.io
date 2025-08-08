@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html alng="en">
+    <meta charset="UTF-8">
+    <meta name="viewport"content="width=device-width initial-scale=1.0">
+   <head>
+  
+    <title>HEADER & FOOTER</title>
+    <link rel="stylesheet" href="">
+  <style>
+    image.{
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid dodgerblue;
+    }
+body.color-change-2x {
+      -webkit-animation: color-change-2x 2s linear infinite alternate both;
+              animation: color-change-2x 2s linear infinite alternate both;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      border:2px solid;
+      display:flow-root;
+    }
+
+    @-webkit-keyframes color-change-2x {
+      0% {
+        background: #19dcea;
+      }
+      100% {
+        background: #b22cff;
+      }
+    }
+@keyframes color-change-2x {
+      0% {
+        background: #19dcea;
+      }
+      100% {
+        background: #b22cff;
+      }
+    }
+
+    /* Dummy content styling */
+    .content {
+      color: white;
+      font-size: 2em;
+      text-align: center;
+      margin-top: 30vh;
+      font-family: sans-serif;
+    }
+  img{
+   display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border-radius:50px;
+  margin-left:120px;
+  
+}
+
+header img {
+ 
+  max-width: 15%;
+  height: auto;
+  border-radius:50px;
+ margin-left:-30px;
+ position:fixed;
+ bottom:0;
+ right:0;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px;
+  color: white;
+  font-family:monospace;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #19dcea;
+  color: #000;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: -10px 10px 5px #21242A;
+  
+}
+
+.services {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  flex-wrap: wrap;
+
+}
+
+.service-card {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  
+}
+  h1{ text-shadow: 5px 5px 2px lightblue,0px -5px 5px grey;
+  box-shadow: 5px 5px 5px:lightgreen;
+}
+ .dropdown button{
+  background-color:gray;
+  color:white;
+  padding:10px 15px;
+   border:dotted;
+   cursor:pointer;
+
+}
+   .dropdown a{
+   display:block;
+   text-decoration:none;
+   padding:10px 15px;
+   
+}
+
+}
+ 
+  </style>     
+<body class="color-change-2x">
+ <form action="https://www.google.com/search">
+           <input name="q" type="search"placeholder="search hear">
+           <input type="submit">
+       </form>
+
+
+<header style="background-color: #101923; color: white; padding: 20px; text-align: center;">
+
+<img src="Junior.png" alt="Junior's Groups Tech Company Logo" width="200">
+
+<h1 style="font-family:monospace;">
+welcome to junior's groups tech company </h1>
+<hr>
+<nav>
+<a href="#Home">Home</a>
+<a href="#About Us">About Us</a>
+<a href="#produc">product</a>
+<a href="#contact">contact</a>
+</nav>
+<hr>
+</header>
+<main>
+
+<h3 style="font-family:monospace; text-align:center;"> We have all product you need bro</h3>
+<hr>
+
+<image src="Junior.webp" alt="It's me" style="width: 100px; height: auto;float:left;">
+<p style="border:1px incut;background-color:#101923;color:white;font-family:monospace;"> 
+About Me
+I am Abbas Mannir (Junior), an aspiring software developer and a passionate forex/crypto trader. I’m dedicated to learning coding (HTML, CSS, and JavaScript) and building projects that improve my skills every day. My goal is to become a full-stack developer and create applications that solve real-world problems.
+</p>
+
+</main>
+<hr>
+<section class="hero">
+  <h2>Innovative Tech Solutions for Everyone</h2>
+  <p>We provide modern, fast, and affordable services for your business or personal brand.</p>
+  <a href="#contact" class="btn">Get Started</a>
+</section>
+
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>Junior's Groups Tech Company is dedicated to solving modern tech problems with smart solutions. We value innovation, teamwork, and customer satisfaction.</p>
+</section>
+
+<section class="services">
+  <div class="service-card">
+    <h3>Web Development</h3>
+    <p>We build responsive and fast websites.</p>
+  </div>
+  <div class="service-card">
+    <h3>Tech Support</h3>
+    <p>24/7 support for all your tech problems.</p>
+  </div>
+</section>
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>Junior's Groups Tech Company is dedicated to solving modern tech problems with smart solutions. We value innovation, teamwork, and customer satisfaction.</p>
+</section>
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+<br>
+    <input type="email" placeholder="Email Address" required>
+<br>
+    <textarea placeholder="Your Message"></textarea>
+<br>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer style="background-color: #101923; color: white; padding: 20px; text-align: center;">
+  <p>&copy; 2025 Junior Dev. All rights reserved.</p>
+
+<a href="email to:Abbasmannir711@gmail.com"> 
+</a>
+
+
+</footer>
+</div>
+</body>
+    
+</html>
